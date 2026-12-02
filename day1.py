@@ -6,3 +6,5 @@ def calculateMean (number1, number2, number3):
     mean = sum/number
     print(mean)
 calculateMean(50, 685,40)    
+
+#git frontend changes tutorial
